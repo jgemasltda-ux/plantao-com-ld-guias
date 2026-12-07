@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Infarto de Ventrículo Direito: · Guia de Bolso</title>
+<style>
+  :root{--bg:#040A16;--card:#0B1629;--card2:#0F1E3A;--sap:#091A36;--cob:#5B8EFF;--gold:#FFB703;--red:#E63946;--grn:#18C984;--txt:#F4F7F8;--mut:#9AB0CE;--wpp:#25D366}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased;padding:18px 14px 40px}
+  .wrap{max-width:540px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+  .hero{background:linear-gradient(155deg,#112B54 0%,#091A36 62%,#040A16 100%);border:1.5px solid rgba(255,183,3,.42);border-radius:20px;padding:20px 18px;position:relative;overflow:hidden}
+  .hero::after{content:'';position:absolute;top:-40px;right:-40px;width:150px;height:150px;background:radial-gradient(circle,rgba(255,183,3,.18),transparent 70%);pointer-events:none}
+  .pill{display:inline-block;background:rgba(255,183,3,.16);color:#FFB703;border:1px solid rgba(255,183,3,.5);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:10px}
+  h1{font-size:25px;line-height:1.14;font-weight:900;letter-spacing:-.3px;margin-bottom:8px}
+  h1 span{color:var(--gold)}
+  .lead{font-size:14.5px;color:#CBD5E1}
+  .card{background:var(--card);border:1.5px solid rgba(75,131,255,.26);border-radius:18px;padding:16px}
+  .card.warn{border-color:rgba(230,57,70,.42)}
+  .card.gold{border-color:rgba(217,167,74,.45)}
+  .sec-tag{font-size:11px;font-weight:900;letter-spacing:1.1px;text-transform:uppercase;color:var(--cob);margin-bottom:6px}
+  .card.warn .sec-tag{color:#FF7582}
+  .card.gold .sec-tag{color:var(--gold)}
+  .sec-tag.grn{color:var(--grn)}
+  h2{font-size:18px;font-weight:900;margin-bottom:10px;line-height:1.2}
+  .metafora{background:var(--card2);border-left:4px solid var(--gold);border-radius:10px;padding:11px 13px;font-size:14px;color:#F8FAFC;margin-bottom:10px}
+  .body-txt{font-size:14px;color:#CBD5E1}
+  .steps{display:flex;flex-direction:column;gap:10px}
+  .step{display:flex;gap:11px;align-items:flex-start;background:var(--card2);border-radius:12px;padding:11px 12px;border:1px solid rgba(24,201,132,.22)}
+  .step-n{flex:0 0 28px;height:28px;border-radius:8px;background:var(--grn);color:#060B17;font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center}
+  .step-t{font-weight:800;font-size:14.5px;color:#F8FAFC;margin-bottom:2px}
+  .step-d{font-size:13.5px;color:#CBD5E1}
+  .mitos{display:flex;flex-direction:column;gap:9px}
+  .mito{display:flex;gap:10px;align-items:flex-start;background:rgba(230,57,70,.09);border:1px solid rgba(230,57,70,.28);border-radius:12px;padding:10px 12px}
+  .mito-x{flex:0 0 24px;height:24px;border-radius:7px;background:var(--red);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .mito-t{font-weight:800;font-size:14px;color:#FECACA;margin-bottom:2px}
+  .mito-d{font-size:13px;color:#E2E8F0}
+  .alert-list{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:13.8px;color:#FEF3C7}
+  .alert-list li{padding-left:18px;position:relative}
+  .alert-list li::before{content:'▸';position:absolute;left:0;color:var(--gold);font-weight:900}
+  .rule-box{background:rgba(217,167,74,.12);border:1.5px solid var(--gold);border-radius:14px;padding:13px 14px;text-align:center}
+  .rule-box strong{display:block;color:var(--gold);font-size:13px;letter-spacing:.8px;text-transform:uppercase;margin-bottom:3px}
+  .rule-box span{font-size:15.5px;font-weight:800;color:#FFF}
+  .funnel{background:linear-gradient(155deg,#112B54 0%,#091A36 68%,#040A16 100%);border:2px solid var(--gold);border-radius:20px;padding:18px 16px;text-align:center}
+  .funnel h2{margin-bottom:6px;font-size:19px}
+  .funnel p{font-size:13.5px;color:#C4D4E8;margin-bottom:14px}
+  .btn{display:block;width:100%;text-decoration:none;font-weight:900;font-size:14.5px;letter-spacing:.4px;padding:13px 16px;border-radius:12px;margin-bottom:9px;text-align:center}
+  .btn-wpp{background:var(--wpp);color:#052E16}
+  .btn-ig{background:#112B54;color:#F4F7F8;border:1.5px solid rgba(255,183,3,.55)}
+  .btn-share{background:transparent;color:var(--gold);border:1.5px solid rgba(255,183,3,.55);margin-bottom:0;font-size:13.5px;padding:10px 14px}
+  footer{text-align:center;font-size:11.5px;color:var(--mut);padding:4px 8px}
+  @media print{body{padding:10px;background:#040A16!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.btn-share{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+      <svg viewBox="0 0 300 300" width="44" height="44" style="flex:0 0 44px;">
+        <circle cx="150" cy="150" r="142" fill="#091A36"/>
+        <circle cx="150" cy="150" r="134" fill="none" stroke="#F4F7F8" stroke-width="8"/>
+        <g transform="translate(0,-4)">
+          <g transform="translate(-9,0)">
+            <path d="M 90 88 H 112 V 144 H 146 V 164 H 90 Z" fill="#F4F7F8"/>
+            <path fill-rule="evenodd" d="M 156 88 H 188 C 213 88 228 104 228 126 C 228 148 213 164 188 164 H 156 Z M 178 106 V 146 H 187 C 199 146 206 138 206 126 C 206 114 199 106 187 106 Z" fill="#F4F7F8"/>
+          </g>
+          <polyline points="66,196 112,196 124,196 134,166 148,224 159,196 234,196" fill="none" stroke="#F4F7F8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+          <polyline points="124,196 134,166 148,224 159,196" fill="none" stroke="#E63946" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle cx="150" cy="242" r="7" fill="#FFB703"/>
+        </g>
+      </svg>
+      <span class="pill" style="margin-bottom:0;">SALA VERMELHA · EP03 · @plantaocomld</span>
+    </div>
+    <h1>Infarto de Ventrículo Direito: <span>A Armadilha do Nitrato</span></h1>
+    <p class="lead">Seu Carlos, 58 anos, chega com 'um elefante no peito'. Entenda por que o remédio mais famoso para dor do infarto pode derrubar a pressão em segundos.</p>
+  </section>
+
+  <section class="card">
+    <div class="sec-tag">POR DENTRO DO CORPO</div>
+    <h2>Por que o Nitrato derruba a pressão nesse infarto?</h2>
+    <div class="metafora">Quando o lado direito do coração infarta, ele vira uma BOMBA D'ÁGUA que só empurra se estiver cheia. Dilatar as veias seca a bomba e a pressão despenca!</div>
+    <p class="body-txt">O ventrículo direito infartado depende criticamente da pré-carga (volume que chega pelas veias) para manter o débito cardíaco. Vasodilatadores venosos como nitrato ou morfina sequestram sangue na periferia e podem precipitar choque cardiogênico súbito.</p>
+  </section>
+
+  <section class="card">
+    <div class="sec-tag grn">PASSO A PASSO NA HORA</div>
+    <h2>O que fazer imediatamente</h2>
+    <div class="steps">
+  <div class="step">
+    <div class="step-n">1</div>
+    <div>
+      <div class="step-t">Reconheça a tríade clássica</div>
+      <div class="step-d">Pressão baixa + pulmões limpos na ausculta + veia jugular estufada acendem o alerta máximo para comprometimento do Ventrículo Direito.</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n">2</div>
+    <div>
+      <div class="step-t">Faça derivações direitas no ECG</div>
+      <div class="step-d">Todo infarto de parede inferior (DII, DIII, aVF) exige registrar V3R e V4R antes de administrar vasodilatadores.</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n">3</div>
+    <div>
+      <div class="step-t">Proteja a pré-carga</div>
+      <div class="step-d">Na sala de emergência, a expansão volêmica cautelosa (com pulmões limpos) sustenta o enchimento do ventrículo direito.</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n">4</div>
+    <div>
+      <div class="step-t">Reperfusão rápida</div>
+      <div class="step-d">Encaminhamento prioritário para angioplastia primária (cateterismo) restaura o fluxo coronariano e salva o miocárdio.</div>
+    </div>
+  </div></div>
+  </section>
+
+  <section class="card warn">
+    <div class="sec-tag">ERROS QUE PIORAM TUDO</div>
+    <h2>O que NUNCA fazer</h2>
+    <div class="mitos">
+  <div class="mito">
+    <div class="mito-x">✕</div>
+    <div>
+      <div class="mito-t">Dar Nitrato em todo infarto sem checar o ECG</div>
+      <div class="mito-d">No infarto de Ventrículo Direito, pode causar hipotensão grave e choque refratário.</div>
+    </div>
+  </div>
+  <div class="mito">
+    <div class="mito-x">✕</div>
+    <div>
+      <div class="mito-t">Usar Morfina de rotina para dor torácica</div>
+      <div class="mito-d">Também reduz a pré-carga venosa e pode mascarar piora hemodinâmica no IAM de VD.</div>
+    </div>
+  </div>
+  <div class="mito">
+    <div class="mito-x">✕</div>
+    <div>
+      <div class="mito-t">Ignorar dor no peito que irradia para braço, costas ou mandíbula</div>
+      <div class="mito-d">Tempo é músculo cardíaco — acione o SAMU 192 imediatamente.</div>
+    </div>
+  </div></div>
+  </section>
+
+  <section class="card gold">
+    <div class="sec-tag">QUANDO CORRER PRO PRONTO-SOCORRO</div>
+    <h2>Sinais de alerta</h2>
+    <ul class="alert-list"><li>Dor ou aperto forte no peito ('elefante no peito') com duração maior que minutos.</li><li>Suor frio, náuseas, palidez ou falta de ar associados ao desconforto torácico.</li><li>Dor irradiando para braço esquerdo, ombros, costas, pescoço ou mandíbula.</li><li>Tontura intensa ou sensação de desmaio junto com dor torácica.</li></ul>
+  </section>
+
+  <div class="rule-box"><strong>Regra de Ouro</strong><span>IAM Inferior? Faça V3R/V4R antes — NUNCA dê Nitrato no Infarto de VD!</span></div>
+
+  <section class="funnel">
+    <span class="pill" style="background:var(--gold);color:#060B17">COMUNIDADE GRATUITA</span>
+    <h2>Quer receber os próximos guias antes de todo mundo?</h2>
+    <p>Comunidade gratuita do Plantão com LD: casos clínicos, primeiros socorros e guias de bolso com evidência direto no celular.</p>
+    <a class="btn btn-wpp" href="https://chat.whatsapp.com/SEU-LINK-COMUNIDADE" target="_blank" rel="noopener">💬 ENTRAR NA COMUNIDADE VIP DO WHATSAPP</a>
+    <a class="btn btn-ig" href="https://instagram.com/plantaocomld" target="_blank" rel="noopener">📲 SEGUIR @plantaocomld NO INSTAGRAM</a>
+    <a class="btn btn-share" href="https://wa.me/?text=Acabei%20de%20salvar%20esse%20guia%20r%C3%A1pido%20de%20Infarto%20de%20Ventr%C3%ADculo%20Direito%3A%20(%40plantaocomld)!%20Vale%20muito%20guardar%20pra%20emerg%C3%AAncias." target="_blank" rel="noopener">↗ Enviar este guia no WhatsApp pra quem precisa</a>
+  </section>
+
+  <footer>
+    <strong>Plantão com LD · Casos de emergência, com evidência.</strong> · Fontes: ESC ACS Guidelines 2023 · SBC · AHA/ACC<br>
+    Conteúdo estritamente educacional baseado em diretrizes científicas oficiais. Não substitui avaliação médica. Em emergência real, ligue 192 (SAMU) ou 193.
+  </footer>
+</main>
+</body>
+</html>

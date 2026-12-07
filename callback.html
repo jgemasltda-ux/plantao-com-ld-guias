@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autorização OAuth · Plantão com LD</title>
+<style>body{background:#040A16;color:#F4F7F8;font-family:system-ui,sans-serif;max-width:640px;margin:60px auto;padding:0 20px;text-align:center}code{display:block;background:#0B1629;border:1px solid #1D3358;border-radius:10px;padding:14px;margin:16px 0;word-break:break-all;color:#FFB703}</style>
+</head>
+<body>
+<h1>Autorização Recebida — Plantão com LD</h1>
+<p>Se você está configurando a API oficial, copie o código abaixo para o comando local:</p>
+<code id="c">Aguardando parâmetro ?code=...</code>
+<script>const p = new URLSearchParams(location.search); if (p.get('code')) document.getElementById('c').textContent = p.get('code');</script>
+</body>
+</html>

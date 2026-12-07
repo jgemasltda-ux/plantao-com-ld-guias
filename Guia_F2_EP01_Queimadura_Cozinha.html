@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Queimadura na Cozinha: · Guia de Bolso</title>
+<style>
+  :root{--bg:#040A16;--card:#0B1629;--card2:#0F1E3A;--sap:#091A36;--cob:#5B8EFF;--gold:#FFB703;--red:#E63946;--grn:#18C984;--txt:#F4F7F8;--mut:#9AB0CE;--wpp:#25D366}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased;padding:18px 14px 40px}
+  .wrap{max-width:540px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+  .hero{background:linear-gradient(155deg,#112B54 0%,#091A36 62%,#040A16 100%);border:1.5px solid rgba(255,183,3,.42);border-radius:20px;padding:20px 18px;position:relative;overflow:hidden}
+  .hero::after{content:'';position:absolute;top:-40px;right:-40px;width:150px;height:150px;background:radial-gradient(circle,rgba(255,183,3,.18),transparent 70%);pointer-events:none}
+  .pill{display:inline-block;background:rgba(255,183,3,.16);color:#FFB703;border:1px solid rgba(255,183,3,.5);font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:10px}
+  h1{font-size:25px;line-height:1.14;font-weight:900;letter-spacing:-.3px;margin-bottom:8px}
+  h1 span{color:var(--gold)}
+  .lead{font-size:14.5px;color:#CBD5E1}
+  .card{background:var(--card);border:1.5px solid rgba(75,131,255,.26);border-radius:18px;padding:16px}
+  .card.warn{border-color:rgba(230,57,70,.42)}
+  .card.gold{border-color:rgba(217,167,74,.45)}
+  .sec-tag{font-size:11px;font-weight:900;letter-spacing:1.1px;text-transform:uppercase;color:var(--cob);margin-bottom:6px}
+  .card.warn .sec-tag{color:#FF7582}
+  .card.gold .sec-tag{color:var(--gold)}
+  .sec-tag.grn{color:var(--grn)}
+  h2{font-size:18px;font-weight:900;margin-bottom:10px;line-height:1.2}
+  .metafora{background:var(--card2);border-left:4px solid var(--gold);border-radius:10px;padding:11px 13px;font-size:14px;color:#F8FAFC;margin-bottom:10px}
+  .body-txt{font-size:14px;color:#CBD5E1}
+  .steps{display:flex;flex-direction:column;gap:10px}
+  .step{display:flex;gap:11px;align-items:flex-start;background:var(--card2);border-radius:12px;padding:11px 12px;border:1px solid rgba(24,201,132,.22)}
+  .step-n{flex:0 0 28px;height:28px;border-radius:8px;background:var(--grn);color:#060B17;font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center}
+  .step-t{font-weight:800;font-size:14.5px;color:#F8FAFC;margin-bottom:2px}
+  .step-d{font-size:13.5px;color:#CBD5E1}
+  .mitos{display:flex;flex-direction:column;gap:9px}
+  .mito{display:flex;gap:10px;align-items:flex-start;background:rgba(230,57,70,.09);border:1px solid rgba(230,57,70,.28);border-radius:12px;padding:10px 12px}
+  .mito-x{flex:0 0 24px;height:24px;border-radius:7px;background:var(--red);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .mito-t{font-weight:800;font-size:14px;color:#FECACA;margin-bottom:2px}
+  .mito-d{font-size:13px;color:#E2E8F0}
+  .alert-list{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:13.8px;color:#FEF3C7}
+  .alert-list li{padding-left:18px;position:relative}
+  .alert-list li::before{content:'▸';position:absolute;left:0;color:var(--gold);font-weight:900}
+  .rule-box{background:rgba(217,167,74,.12);border:1.5px solid var(--gold);border-radius:14px;padding:13px 14px;text-align:center}
+  .rule-box strong{display:block;color:var(--gold);font-size:13px;letter-spacing:.8px;text-transform:uppercase;margin-bottom:3px}
+  .rule-box span{font-size:15.5px;font-weight:800;color:#FFF}
+  .funnel{background:linear-gradient(155deg,#112B54 0%,#091A36 68%,#040A16 100%);border:2px solid var(--gold);border-radius:20px;padding:18px 16px;text-align:center}
+  .funnel h2{margin-bottom:6px;font-size:19px}
+  .funnel p{font-size:13.5px;color:#C4D4E8;margin-bottom:14px}
+  .btn{display:block;width:100%;text-decoration:none;font-weight:900;font-size:14.5px;letter-spacing:.4px;padding:13px 16px;border-radius:12px;margin-bottom:9px;text-align:center}
+  .btn-wpp{background:var(--wpp);color:#052E16}
+  .btn-ig{background:#112B54;color:#F4F7F8;border:1.5px solid rgba(255,183,3,.55)}
+  .btn-share{background:transparent;color:var(--gold);border:1.5px solid rgba(255,183,3,.55);margin-bottom:0;font-size:13.5px;padding:10px 14px}
+  footer{text-align:center;font-size:11.5px;color:var(--mut);padding:4px 8px}
+  @media print{body{padding:10px;background:#040A16!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.btn-share{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+      <svg viewBox="0 0 300 300" width="44" height="44" style="flex:0 0 44px;">
+        <circle cx="150" cy="150" r="142" fill="#091A36"/>
+        <circle cx="150" cy="150" r="134" fill="none" stroke="#F4F7F8" stroke-width="8"/>
+        <g transform="translate(0,-4)">
+          <g transform="translate(-9,0)">
+            <path d="M 90 88 H 112 V 144 H 146 V 164 H 90 Z" fill="#F4F7F8"/>
+            <path fill-rule="evenodd" d="M 156 88 H 188 C 213 88 228 104 228 126 C 228 148 213 164 188 164 H 156 Z M 178 106 V 146 H 187 C 199 146 206 138 206 126 C 206 114 199 106 187 106 Z" fill="#F4F7F8"/>
+          </g>
+          <polyline points="66,196 112,196 124,196 134,166 148,224 159,196 234,196" fill="none" stroke="#F4F7F8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+          <polyline points="124,196 134,166 148,224 159,196" fill="none" stroke="#E63946" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle cx="150" cy="242" r="7" fill="#FFB703"/>
+        </g>
+      </svg>
+      <span class="pill" style="margin-bottom:0;">GUIA DE CASA · F2-EP01 · @plantaocomld</span>
+    </div>
+    <h1>Queimadura na Cozinha: <span>O Que Fazer em 20 Minutos</span></h1>
+    <p class="lead">Bia, 6 anos, se queimou com óleo quente. Veja o passo a passo oficial que salva a pele e os 3 mitos caseiros que aprofundam a lesão.</p>
+  </section>
+
+  <section class="card">
+    <div class="sec-tag">POR DENTRO DO CORPO</div>
+    <h2>Por que manteiga, pasta e gelo pioram?</h2>
+    <div class="metafora">Manteiga e pasta de dente viram uma TAMPA DE PANELA na pele: prendem o calor e continuam cozinhando o tecido por dentro!</div>
+    <p class="body-txt">Mesmo após sair do fogo, o calor continua penetrando da epiderme para a derme. Substâncias gordurosas selam esse calor e aumentam o risco de infecção. Já o gelo provoca vasoconstrição brusca, reduzindo o oxigênio local e agravando a necrose (isquemia).</p>
+  </section>
+
+  <section class="card">
+    <div class="sec-tag grn">PASSO A PASSO NA HORA</div>
+    <h2>O que fazer imediatamente</h2>
+    <div class="steps">
+  <div class="step">
+    <div class="step-n">1</div>
+    <div>
+      <div class="step-t">Água corrente fresca por 20 minutos</div>
+      <div class="step-d">Coloque o local sob água em temperatura ambiente/fresca imediatamente — sem gelo! Isso interrompe o dano térmico e alivia a dor.</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n">2</div>
+    <div>
+      <div class="step-t">Retire pulseiras, anéis e relógios</div>
+      <div class="step-d">Tire acessórios antes que a pele inche (edema) e prenda a circulação.</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n">3</div>
+    <div>
+      <div class="step-t">Cubra frouxo com filme PVC limpo</div>
+      <div class="step-d">Depois de resfriar e desligar a torneira, envolva frouxamente com plástico filme limpo (ou pano limpo úmido) sem apertar.</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n">4</div>
+    <div>
+      <div class="step-t">Procure avaliação no Pronto-Socorro</div>
+      <div class="step-d">Especialmente em crianças, bolhas extensas ou áreas sensíveis.</div>
+    </div>
+  </div></div>
+  </section>
+
+  <section class="card warn">
+    <div class="sec-tag">ERROS QUE PIORAM TUDO</div>
+    <h2>O que NUNCA fazer</h2>
+    <div class="mitos">
+  <div class="mito">
+    <div class="mito-x">✕</div>
+    <div>
+      <div class="mito-t">Passar manteiga, óleo, pasta de dente ou pó de café</div>
+      <div class="mito-d">Retêm calor no tecido, contaminam a ferida e causam dor intensa na limpeza hospitalar.</div>
+    </div>
+  </div>
+  <div class="mito">
+    <div class="mito-x">✕</div>
+    <div>
+      <div class="mito-t">Colocar gelo direto na queimadura</div>
+      <div class="mito-d">Esmaga os vasos sanguíneos (vasoconstrição) e aprofunda a lesão por falta de sangue.</div>
+    </div>
+  </div>
+  <div class="mito">
+    <div class="mito-x">✕</div>
+    <div>
+      <div class="mito-t">Estourar a bolha em casa</div>
+      <div class="mito-d">A bolha íntegra é um curativo biológico natural; estourá-la abre porta direta para bactérias.</div>
+    </div>
+  </div></div>
+  </section>
+
+  <section class="card gold">
+    <div class="sec-tag">QUANDO CORRER PRO PRONTO-SOCORRO</div>
+    <h2>Sinais de alerta</h2>
+    <ul class="alert-list"><li>Queimadura em criança, idoso ou gestante.</li><li>Lesão em rosto, mãos, pés, articulações ou região genital.</li><li>Queimadura elétrica, química, circular no braço/perna ou maior que a palma da mão.</li><li>Sinais de infecção nas horas seguintes (pus, febre, vermelhidão se espalhando).</li></ul>
+  </section>
+
+  <div class="rule-box"><strong>Regra de Ouro</strong><span>Cabo da panela SEMPRE virado para dentro do fogão!</span></div>
+
+  <section class="funnel">
+    <span class="pill" style="background:var(--gold);color:#060B17">COMUNIDADE GRATUITA</span>
+    <h2>Quer receber os próximos guias antes de todo mundo?</h2>
+    <p>Comunidade gratuita do Plantão com LD: casos clínicos, primeiros socorros e guias de bolso com evidência direto no celular.</p>
+    <a class="btn btn-wpp" href="https://chat.whatsapp.com/SEU-LINK-COMUNIDADE" target="_blank" rel="noopener">💬 ENTRAR NA COMUNIDADE VIP DO WHATSAPP</a>
+    <a class="btn btn-ig" href="https://instagram.com/plantaocomld" target="_blank" rel="noopener">📲 SEGUIR @plantaocomld NO INSTAGRAM</a>
+    <a class="btn btn-share" href="https://wa.me/?text=Acabei%20de%20salvar%20esse%20guia%20r%C3%A1pido%20de%20Queimadura%20na%20Cozinha%3A%20(%40plantaocomld)!%20Vale%20muito%20guardar%20pra%20emerg%C3%AAncias." target="_blank" rel="noopener">↗ Enviar este guia no WhatsApp pra quem precisa</a>
+  </section>
+
+  <footer>
+    <strong>Plantão com LD · Casos de emergência, com evidência.</strong> · Fontes: Sociedade Brasileira de Queimaduras (SBQ) · AHA / Red Cross First Aid 2024–2025<br>
+    Conteúdo estritamente educacional baseado em diretrizes científicas oficiais. Não substitui avaliação médica. Em emergência real, ligue 192 (SAMU) ou 193.
+  </footer>
+</main>
+</body>
+</html>
